@@ -1,6 +1,6 @@
 cask "opsifier" do
-  version "0.24.0"
-  sha256 "e90579e93947ff46cc795e5c6e4f28ad1124a9cae744636e80610bc8433ec5a4"
+  version "0.25.0"
+  sha256 "f113d5ac1ea97a15e46ba1e00689af80f21f3fe2a10f88cd5e54ae8dc0a7b46c"
 
   url "https://github.com/voidagency/opsifier/releases/download/v#{version}/opsifier"
   name "Opsifier"
